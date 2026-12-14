@@ -1,5 +1,12 @@
 [server]
 # Only reachable from this computer — not from your Wi-Fi network or the internet
+
+[server]
+fileWatcherType = "none"
+headless = true
+enableCORS = false
+enableXsrfProtection = true
+
 address = "127.0.0.1"
 headless = false
 maxUploadSize = 50
