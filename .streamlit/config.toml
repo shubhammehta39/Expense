@@ -1,0 +1,14 @@
+[server]
+# Only reachable from this computer — not from your Wi-Fi network or the internet
+address = "127.0.0.1"
+headless = false
+maxUploadSize = 50
+
+[browser]
+# Don't send usage statistics to Streamlit
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[theme]
+base = "light"
+primaryColor = "#1565C0"
